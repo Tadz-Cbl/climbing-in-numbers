@@ -1,0 +1,160 @@
+Climbing in numbers
+Copyright (c) 2026 Tadzio Cabale, Krimp (https://krimpclimb.com). All rights reserved.
+Terms of 30 December 2026.
+
+1. Notes: text, figures, tables, results, PDF files and the Excel model
+   No open licence is given. Unless you are a competitor of Krimp (section 2), you may:
+   - read the notes and link to them;
+   - use them for yourself, to study or to teach;
+   - use the results, and fill in the Excel model, to run your own climbing gym or to plan one;
+   - quote a short passage, give a result in your own words, or show one figure or one table, unchanged, with this credit (and a link, where links work):
+       Source: Krimp, "<title of the note>", Tadzio Cabale, 2026. <address of the note>. All rights reserved.
+     Keep the line "Krimp krimpclimb.com" that comes with a figure or a table.
+   Anything else needs written permission: krimpclimb@gmail.com. This covers a copy of a note, a PDF or the Excel model put online elsewhere, a translation, a changed version, and any other use in something you sell.
+   The notes are given as they are, without warranty.
+
+2. Competitors of Krimp
+   A competitor is any person or company that makes, sells or prepares an app, software or an online service for climbers or for climbing gyms, and anyone working for them on it. A gym is not one for the site, bookings or app it runs for its own customers only. Nor is a club, a school or a news outlet for its own site or articles.
+   A competitor may read the notes and link to them. Without written permission, it may not copy, publish, translate, adapt or use the notes, their figures, tables and results, the Excel model or the code, for any purpose, such as a product, prices, a post, a sales document, an advertisement, a funding file or an internal study, even with credit to Krimp.
+
+3. Code, data mining, name and logo
+   - Code, including the scripts inside the pages: you may run the pages in a browser. Copying, changing or reusing the code needs written permission.
+   - Text and data mining, including to train an AI model, is reserved (Directive (EU) 2019/790, article 4; French intellectual property code, article L122-5-3, III).
+   - Except for the data of section 4, where the data gathered in the tables are a protected database, taking out or reusing a substantial part is not allowed (French intellectual property code, articles L341-1 and L342-1).
+   - The name Krimp and its logo are reserved, except to write the credit.
+
+4. Work of others, which keeps its own licence, also where the notes show it. Nothing above limits these licences.
+   - Gyms (salles.json, salles-manquantes.csv, villes.json): contains information from Krimp gyms, (c) OpenStreetMap contributors and Krimp gyms contributors,
+     https://github.com/Tadz-Cbl/krimp-gyms, under the Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/
+   - Attendance of a campus gym (mardi-campus.json): made from Nick Rose, Crowdedness at the Campus Gym, Kaggle, 2017, under the Open Database License 1.0
+   - Example route (exemple.gpx): (c) OpenStreetMap contributors, Open Database License 1.0. Heights: IGN, RGE ALTI, Licence Ouverte 2.0
+   - Climbing sites (sites.json): made from Camptocamp, CC BY-SA 3.0, https://creativecommons.org/licenses/by-sa/3.0/
+   - Weather forecasts: MET Norway, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/, changed
+   - Other public sources are named in each note
+   - Temml, (c) 2020 Ron Kok, MIT License
+   - Latin Modern fonts, changed: cut down to the characters in use, two spaces added, outlines converted to TrueType. GUST Font License, https://www.gust.org.pl/projects/e-foundry/licenses
+   - Archivo and Big Shoulders fonts, SIL Open Font License 1.1
+
+5. The law
+   These terms do not take away what the law allows everyone, such as a short quotation with its source.
+
+------------------------------------------------------------------------
+
+Temml
+
+The MIT License (MIT)
+
+Copyright (c) 2020 Ron Kok
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+------------------------------------------------------------------------
+
+Archivo and Big Shoulders
+
+Copyright 2020 The Archivo Project Authors (https://github.com/Omnibus-Type/Archivo)
+Copyright 2019 The Big Shoulders Project Authors (https://github.com/xotypeco/big_shoulders)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.

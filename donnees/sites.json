@@ -1,0 +1,367 @@
+[
+{
+"id": "cuvier",
+"nom": "Fontainebleau, Bas Cuvier",
+"lat": 48.4462,
+"lon": 2.6374,
+"alt": 90,
+"roche": "gres",
+"face": "",
+"faces": [],
+"dep": "77",
+"commune": "Fontainebleau",
+"c2c": 102339,
+"v": 12
+},
+{
+"id": "isatis",
+"nom": "Fontainebleau, Isatis",
+"lat": 48.4096,
+"lon": 2.6005,
+"alt": 90,
+"roche": "gres",
+"face": "",
+"faces": [],
+"dep": "77",
+"commune": "Fontainebleau",
+"c2c": 463726,
+"v": 1
+},
+{
+"id": "ceuse",
+"nom": "Céüse, Biographie",
+"lat": 44.4982,
+"lon": 5.949,
+"alt": 1800,
+"roche": "calcaire",
+"face": "SE",
+"faces": [
+"SE"
+],
+"dep": "05",
+"commune": "Sigoyer",
+"c2c": 103719,
+"v": 6
+},
+{
+"id": "verdon",
+"nom": "Verdon, Escalès",
+"lat": 43.7757,
+"lon": 6.3866,
+"alt": 1000,
+"roche": "calcaire",
+"face": "S",
+"faces": [
+"S",
+"SE"
+],
+"dep": "04",
+"commune": "La Palud-sur-Verdon",
+"c2c": 1206075,
+"v": 3
+},
+{
+"id": "buoux",
+"nom": "Buoux",
+"lat": 43.822,
+"lon": 5.3807,
+"alt": 450,
+"roche": "molasse",
+"face": "S",
+"faces": [
+"SE",
+"SW",
+"W",
+"S"
+],
+"dep": "84",
+"commune": "Buoux",
+"c2c": 102357,
+"v": 9
+},
+{
+"id": "tarn",
+"nom": "Gorges du Tarn, Baumes Basses",
+"lat": 44.2951,
+"lon": 3.2387,
+"alt": 420,
+"roche": "calcaire",
+"face": "S",
+"faces": [
+"S"
+],
+"dep": "48",
+"commune": "Massegros Causses Gorges",
+"c2c": 103711,
+"v": 6
+},
+{
+"id": "jonte",
+"nom": "Gorges de la Jonte",
+"lat": 44.1924,
+"lon": 3.2302,
+"alt": 800,
+"roche": "calcaire",
+"face": "S",
+"faces": [
+"SW",
+"S",
+"SE",
+"E"
+],
+"dep": "48",
+"commune": "Saint-Pierre-des-Tripiers",
+"c2c": 43028,
+"v": 5
+},
+{
+"id": "boffi",
+"nom": "Le Boffi, Dourbie",
+"lat": 44.1134,
+"lon": 3.1474,
+"alt": 790,
+"roche": "calcaire",
+"face": "S",
+"faces": [
+"S"
+],
+"dep": "12",
+"commune": "Millau",
+"c2c": 411693,
+"v": 3
+},
+{
+"id": "envau",
+"nom": "Calanques, En Vau",
+"lat": 43.202,
+"lon": 5.4978,
+"alt": 3,
+"roche": "calcaire",
+"face": "N",
+"faces": [
+"N",
+"NE"
+],
+"dep": "13",
+"commune": "Marseille",
+"c2c": 103615,
+"v": 3
+},
+{
+"id": "victoire",
+"nom": "Sainte-Victoire, Saint-Ser",
+"lat": 43.534,
+"lon": 5.6357,
+"alt": 850,
+"roche": "calcaire",
+"face": "S",
+"faces": [
+"S"
+],
+"dep": "13",
+"commune": "Puyloubier",
+"c2c": 40681,
+"v": 2
+},
+{
+"id": "mouries",
+"nom": "Mouriès, face sud",
+"lat": 43.7106,
+"lon": 4.8787,
+"alt": 100,
+"roche": "calcaire",
+"face": "S",
+"faces": [
+"S"
+],
+"dep": "13",
+"commune": "Mouriès",
+"c2c": 959708,
+"v": 2
+},
+{
+"id": "targassonne",
+"nom": "Targassonne",
+"lat": 42.4956,
+"lon": 1.967,
+"alt": 1500,
+"roche": "granit",
+"face": "",
+"faces": [
+"S"
+],
+"dep": "66",
+"commune": "Angoustrine-Villeneuve-des-Escaldes",
+"c2c": 102287,
+"v": 9
+},
+{
+"id": "orpierre",
+"nom": "Orpierre, Quiquillon",
+"lat": 44.3188,
+"lon": 5.6987,
+"alt": 900,
+"roche": "calcaire",
+"face": "SW",
+"faces": [
+"SW",
+"W"
+],
+"dep": "05",
+"commune": "Orpierre",
+"c2c": 103699,
+"v": 7
+},
+{
+"id": "claret",
+"nom": "Claret",
+"lat": 43.8721,
+"lon": 3.8707,
+"alt": 350,
+"roche": "calcaire",
+"face": "S",
+"faces": [
+"SE",
+"S"
+],
+"dep": "34",
+"commune": "Claret",
+"c2c": 102200,
+"v": 9
+},
+{
+"id": "russan",
+"nom": "Russan",
+"lat": 43.9269,
+"lon": 4.3377,
+"alt": 160,
+"roche": "calcaire",
+"face": "S",
+"faces": [
+"S",
+"SW",
+"SE"
+],
+"dep": "30",
+"commune": "Sainte-Anastasie",
+"c2c": 102197,
+"v": 10
+},
+{
+"id": "saffres",
+"nom": "Saffres",
+"lat": 47.3716,
+"lon": 4.582,
+"alt": 475,
+"roche": "calcaire",
+"face": "S",
+"faces": [
+"S"
+],
+"dep": "21",
+"commune": "Saffres",
+"c2c": 102171,
+"v": 8
+},
+{
+"id": "ailefroide",
+"nom": "Ailefroide, blocs",
+"lat": 44.8913,
+"lon": 6.4469,
+"alt": 1550,
+"roche": "granit",
+"face": "",
+"faces": [],
+"dep": "05",
+"commune": "Vallouise-Pelvoux",
+"c2c": 232234,
+"v": 1
+},
+{
+"id": "presles",
+"nom": "Presles, Buis",
+"lat": 45.0741,
+"lon": 5.3777,
+"alt": 1009,
+"roche": "calcaire",
+"face": "S",
+"faces": [
+"W",
+"S",
+"SE"
+],
+"dep": "38",
+"commune": "Choranche",
+"c2c": 40756,
+"v": 9
+},
+{
+"id": "calames",
+"nom": "Calamès, Ariège",
+"lat": 42.8697,
+"lon": 1.558,
+"alt": 1066,
+"roche": "calcaire",
+"face": "S",
+"faces": [
+"S",
+"SE",
+"SW"
+],
+"dep": "09",
+"commune": "Bédeilhac-et-Aynat",
+"c2c": 102120,
+"v": 8
+},
+{
+"id": "auzat",
+"nom": "Auzat, Ariège",
+"lat": 42.7581,
+"lon": 1.4732,
+"alt": 800,
+"roche": "granit",
+"face": "S",
+"faces": [
+"SE",
+"SW",
+"S"
+],
+"dep": "09",
+"commune": "Auzat",
+"c2c": 102119,
+"v": 5
+},
+{
+"id": "troubat",
+"nom": "Troubat, Pyrénées",
+"lat": 42.9762,
+"lon": 0.587,
+"alt": 900,
+"roche": "calcaire",
+"face": "SW",
+"faces": [
+"SW",
+"W"
+],
+"dep": "65",
+"commune": "Troubat",
+"c2c": 102282,
+"v": 6
+},
+{
+"id": "vingrau",
+"nom": "Vingrau",
+"lat": 42.8537,
+"lon": 2.7937,
+"alt": 300,
+"roche": "calcaire",
+"face": "W",
+"faces": [
+"W"
+],
+"dep": "66",
+"commune": "Vingrau",
+"c2c": 102288,
+"v": 13
+}
+]

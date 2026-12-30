@@ -1,0 +1,23 @@
+id,name,city,region,lat,lon,website,position,source
+m01,Grimp'A Bloc,Amiens,80,49.90267,2.28549,https://grimpabloc.fr,ban,https://grimpabloc.fr
+m02,Bloc Session Ardennes,Donchery,08,49.70951,4.86770,https://www.blocsession.com,ban,https://www.ardennes.com/en/sports-activity/climbing-room-block-session-ardennes/
+m03,Bloc Spot,Gond-Pontouvre,16,45.67078,0.16269,https://blocspot.fr,osm,https://blocspot.fr
+m04,Edenwall,Charnay-lès-Mâcon,71,46.31142,4.81169,https://www.edenwall.fr,ban,https://www.edenwall.fr/accueil/contact/
+m05,South Block Park,Puget-sur-Argens,83,43.44824,6.67989,https://www.southblockpark.fr,ban,https://cotedazurfrance.fr/offres/south-block-park-puget-sur-argens-fr-6470812/
+m06,Boomsy,Saint-Malo,35,48.63768,-1.98912,https://boomsy.fr,ban,https://boomsy.fr/
+m07,Le Lâcher Prise,Le Coteau,42,46.01112,4.10095,https://lacherprise-roanne.fr,ban,http://lacherprise-roanne.fr/
+m08,Contre Pointe,Saint-Doulchard,18,47.11229,2.37667,https://contrepointe.fr,ban,http://contrepointe.fr/
+m09,Upzone 360 Bourg-en-Bresse,Viriat,01,46.22327,5.20527,https://upzone360-bourg.com,ban,http://upzone360-bourg.com/
+m10,Antipode Brive,Brive-la-Gaillarde,19,45.14727,1.48925,https://antipode24.com,osm,https://antipode24.com/
+m11,Le Sporting Agen,Agen,47,44.19033,0.61612,https://www.lesportingagen.fr,osm,https://www.lesportingagen.fr/
+m12,Unibloc,Carcassonne,11,43.20917,2.31544,https://unibloc-escalade.fr,osm,https://www.tourisme-occitanie.com/fr/fiche/equipement/unibloc-carcassonne_TFOLOILAR011V516A4E/
+m13,Bassin à Bloc,Gujan-Mestras,33,44.61341,-1.09609,https://www.bassinabloc.fr,ban,http://www.bassinabloc.fr/
+m14,Eleven Sport Game,Narbonne,11,43.17194,2.97993,https://www.elevensportgame.fr,ban,https://www.tourisme-occitanie.com/fr/fiche/equipement/eleven-sport-game-narbonne_TFOLOILAR011V50O9I1/
+m15,Ever Go,Saint-Martin-Boulogne,62,50.72897,1.66596,https://evergo.fr,ban,https://evergo.fr/contact/
+m16,Playbox,Mouilleron-le-Captif,85,46.70981,-1.42753,https://www.playbox85.com,ban,https://www.playbox85.com/contact/
+m17,Unitrack,Bruay-la-Buissière,62,50.47609,2.54534,https://www.unitrack-france.com/escalade/,ban,https://www.unitrack-france.com/escalade/
+m18,Bon Spot,Marcq-en-Barœul,59,50.64827,3.11691,https://bonspot.fr,osm,https://bonspot.fr/contact/
+m19,Hop'n Bloc,Saint-Étienne-lès-Remiremont,88,48.01282,6.60830,https://hopnbloc.com,ban,https://hopnbloc.com/tarifs
+m20,Gravity Bloc,Sochaux,25,47.51254,6.83598,https://gravitybloc.fr,ban,https://gravitybloc.fr/
+m21,100% Grimpe,Saint-Estève,66,42.71996,2.85115,,ban,https://www.tourisme-pyreneesorientales.com/activites/100-grimpe-salle-descalade-saint-esteve-fr-5743866/
+m22,Bloc'C,Labruguière,81,43.54827,2.27433,,ban,https://www.tourisme-occitanie.com/fr/fiche/equipement/bloc-c-salle-de-sport-et-d-escalade-labruguiere_TFOSITRA2_LOI_7513153/
